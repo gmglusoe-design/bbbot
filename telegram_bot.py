@@ -18,13 +18,19 @@ ADMIN_USER_ID = 8675440011  # User to receive logs and scheduled messages
 
 # List of random responses (Edit this list with your own messages)
 RESPONSE_LIST = [
-    "Test Response 1",
-    "Test Response 2",
-    "Test Response 3",
-    "Prank Message A",
-    "Prank Message B",
-    "Random Reply X",
-    "Random Reply Y"
+    "ကိုမေကိုလိုး",
+    "မင်းမေလင် မဟုတ်ဘူး ",
+    "လီးရုပ်",
+    "စပစား",
+    "မအေပေး",
+    "ကိုယ့်ဖွားကိုယ်ချောင်း",
+    "နှမပေး",
+    "လီးစား",
+    "ဘောဘဲဟျောင့် ",
+    "စောက်ပေါလာမလုပ်နဲ့ ",
+    "စောက်ရူး ပါကွာ ",
+    "မင်းကိုစောက်ခွက်ရိုက်တော့မယ်",
+    "ဒိုးတော့မင်းဒိုးတော့ "
 ]
 
 # Scheduled message times in Beijing Time (UTC+8)
